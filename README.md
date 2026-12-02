@@ -14,7 +14,14 @@ I developed a microscopic traffic simulation in SUMO to model mixed traffic cons
 - Visualized and compared EV energy consumption patterns.
 
 # Figure title: SUMO Simulation Configuration File (.sumocfg)
+
 ![EV](EV.png)
 
-# EV Energy Consumption Pattern
+## EV Energy Consumption Pattern
+
+![Energy Consumption over Time](Energy%20Consumption%20over%20time.png) 
+
+The figure showcases the variation in electric vehicle (EV) energy consumption throughout the simulation period. Initially, energy consumption fluctuates considerably, exhibiting both positive and negative values. Negative values may indicate regenerative energy recovery during vehicle deceleration or braking. After that, the energy profile remains approximately zero for an extended period, indicating little or no recorded electrical energy consumption. Toward the end of the simulation, another period of increased energy consumption is observed, reaching a peak before gradually declining.
+
+Overall, the energy consumption pattern demonstrates variations in electrical energy demand and potential regenerative energy recovery throughout the simulation.
 
