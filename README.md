@@ -15,3 +15,6 @@ I developed a microscopic traffic simulation in SUMO to model mixed traffic cons
 
 # Figure title: SUMO Simulation Configuration File (.sumocfg)
 ![EV](EV.png)
+
+# EV Energy Consumption Pattern
+
